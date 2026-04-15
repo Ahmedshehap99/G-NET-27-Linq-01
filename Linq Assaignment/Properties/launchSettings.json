@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Linq Assaignment": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
